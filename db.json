@@ -1,0 +1,33 @@
+{
+  "projects": [
+    {
+      "id": "8852",
+      "name": "Contratar um PMO",
+      "budget": "15000",
+      "category": {
+        "id": "4",
+        "name": "Planejamento"
+      },
+      "cost": 0,
+      "services": []
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Infra"
+    },
+    {
+      "id": "2",
+      "name": "Desenvolvimento"
+    },
+    {
+      "id": "3",
+      "name": "Desgin"
+    },
+    {
+      "id": "4",
+      "name": "Planejamento"
+    }
+  ]
+}

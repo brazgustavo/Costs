@@ -1,0 +1,163 @@
+.projects_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.title_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 1rem;
+}
+
+.title_container h1 {
+    color: #333;
+    margin: 0;
+}
+
+.projects_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.project_card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #e0e0e0;
+}
+
+.project_card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.project_card h3 {
+    margin: 0 0 1rem 0;
+    color: #333;
+    font-size: 1.25rem;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 0.5rem;
+}
+
+.project_card p {
+    margin: 0.5rem 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.project_card p span {
+    font-weight: bold;
+    color: #333;
+}
+
+.budget {
+    color: #28a745;
+}
+
+.category {
+    color: #007bff;
+}
+
+.card_actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+.edit_btn, .delete_btn {
+    flex: 1;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.edit_btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.edit_btn:hover {
+    background-color: #0056b3;
+}
+
+.delete_btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.delete_btn:hover {
+    background-color: #c82333;
+}
+
+.loading, .error {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.1rem;
+}
+
+.loading {
+    color: #666;
+}
+
+.error {
+    color: #dc3545;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+    margin: 2rem auto;
+    max-width: 500px;
+}
+
+.no_projects {
+    text-align: center;
+    padding: 3rem;
+    color: #666;
+    font-size: 1.1rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 2px dashed #dee2e6;
+}
+
+.no_projects a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.no_projects a:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .projects_container {
+        padding: 1rem;
+    }
+
+    .title_container {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .projects_grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .card_actions {
+        flex-direction: column;
+    }
+}
